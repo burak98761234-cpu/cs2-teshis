@@ -1,0 +1,28 @@
+﻿CS2 ÇÖKME TEŞHİS VE DÜZELTME
+============================
+
+NASIL KULLANILIR
+1) ZIP dosyasına sağ tıkla > "Tümünü ayıkla".
+2) Açılan klasörde CS2_DUZELT dosyasına çift tıkla.
+   Mavi "Windows bilgisayarınızı korudu" yazısı çıkarsa:
+   "Ek bilgi" > "Yine de çalıştır".
+3) İzin sorulursa EVET de.
+4) ENTER tuşuna bas. Gerisini araç yapar (2-30 dakika). Pencereyi kapatma.
+5) Bitince:
+   - Ekranda "YENİDEN BAŞLAT" yazıyorsa bilgisayarı yeniden başlat.
+   - Açılan klasördeki CS2_Teshis_GONDER.zip dosyasını arkadaşına gönder.
+   - Tarayıcıda açılan raporun en üstündeki turuncu kutu, programın
+     yapamadığı işleri yazar (BIOS, güç kaynağı, sıcaklık gibi).
+
+PC OYUN SIRASINDA TAMAMEN KAPANIYORSA
+- Oynamadan önce IZLEME_BASLAT dosyasına çift tıkla.
+- Açılan pencereyi kapatma, küçült ve oyna.
+- PC kapanınca tekrar aç ve CS2_DUZELT dosyasına çift tıkla.
+  Rapor, kapanmadan hemen önceki değerleri gösterir.
+
+GÜVENLİ Mİ?
+- Değişiklikten önce sistem geri yükleme noktası alınır.
+- Yapılan her şey ve nasıl geri alınacağı Masaüstü\CS2_Teshis klasöründeki
+  duzeltmeler_*.txt dosyasına yazılır.
+- Hiçbir oyun, oyun ayarı ya da program silinmez (sadece Steam'in geçici
+  önbelleği temizlenebilir, Steam onu kendisi yeniden oluşturur).
